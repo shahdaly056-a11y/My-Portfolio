@@ -487,6 +487,18 @@ a:hover{
 
 }
 
+.project-links {
+    display: flex;
+    gap: 12px;
+    margin-top: auto;
+}
+
+.project-link:hover {
+    color: #C4B5FD;
+    transform: translateY(-3px);
+}
+
+
 .project-link:hover {
     color: #DDD6FE;
     gap: 12px;
